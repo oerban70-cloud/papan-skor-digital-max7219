@@ -12,7 +12,7 @@ ke nol — tahan yang lama ini sengaja, supaya skor tidak terhapus tanpa
 sengaja saat pertandingan sedang ramai.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/UWS3qoZpBL4
 
 ## Komponen
 
